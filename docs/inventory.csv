@@ -1,0 +1,17 @@
+file,source_url,retrieved_on,n_rows,n_columns,pct_missing_cells,size_mb,md5,inventory_run_on
+allergies.csv,https://synthea.mitre.org/downloads,29-11-2026,5417,6,16.49,0.63,70e300b7d8cb29cdc50b3abc946fcc70,2026-11-30
+careplans.csv,https://synthea.mitre.org/downloads,29-11-2026,37715,9,7.08,7.57,6d06245cb2d75922a590649caacf8cd7,2026-11-30
+conditions.csv,https://synthea.mitre.org/downloads,29-11-2026,114544,6,7.49,14.12,edbe9892774db0ca39adf6d645d0f5bb,2026-11-30
+devices.csv,https://synthea.mitre.org/downloads,29-11-2026,2360,7,5.36,0.51,5a43d77611df374a6313f264e86f4af3,2026-11-30
+encounters.csv,https://synthea.mitre.org/downloads,29-11-2026,321528,15,10.38,99.71,65349868c84eda7101df7f762c721a4a,2026-11-30
+imaging_studies.csv,https://synthea.mitre.org/downloads,29-11-2026,4504,10,0,1.05,0c631af86296f8b7cae77d943f7686dd,2026-11-30
+immunizations.csv,https://synthea.mitre.org/downloads,29-11-2026,16481,6,0,2.23,9bf6ecf437155c403e9bce5245968428,2026-11-30
+medications.csv,https://synthea.mitre.org/downloads,29-11-2026,431262,13,4.08,101.77,a7956e43e03dc810aa08818307d6767a,2026-11-30
+observations.csv,https://synthea.mitre.org/downloads,29-11-2026,1659750,8,0.94,250.49,6bb639b2aacf184b15e91754c5b39c1b,2026-11-30
+organizations.csv,https://synthea.mitre.org/downloads,29-11-2026,5499,11,1.56,0.83,e644decc31ab369f701e6eebc114adcc,2026-11-30
+patients.csv,https://synthea.mitre.org/downloads,29-11-2026,12352,25,15.19,3.52,1b855a50586723df311afe2113aed50c,2026-11-30
+payer_transitions.csv,https://synthea.mitre.org/downloads,29-11-2026,41392,5,1.49,3.72,fab9ff3993809a35a3f29bf9ec01d088,2026-11-30
+payers.csv,https://synthea.mitre.org/downloads,29-11-2026,10,21,2.38,0,44050af2da1eb89c8ac7aa0fefd86446,2026-11-30
+procedures.csv,https://synthea.mitre.org/downloads,29-11-2026,100427,8,6.21,16.56,3d7b299e9782fcecaadb0ed73b1eeabf,2026-11-30
+providers.csv,https://synthea.mitre.org/downloads,29-11-2026,31764,12,0,5.67,03fd05b361d17153bac7d0a21d59d578,2026-11-30
+supplies.csv,https://synthea.mitre.org/downloads,29-11-2026,143110,6,0,20.54,f0b410567483a7d707e9d5f00134c86c,2026-11-30
